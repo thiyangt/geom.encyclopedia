@@ -221,7 +221,7 @@ Visualize two quantitative variables of information inside a heatmap cell using 
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5}
+```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5, eval=FALSE}
 library(ggDoubleHeat)
 worldbankdata[254:263, ] |>
   ggplot(aes(y = Year, x=Income)) + 
@@ -258,7 +258,7 @@ Visualize two quantitative variables of information inside a heatmap cell using 
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5}
+```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5, eval=FALSE}
 library(ggDoubleHeat)
 worldbankdata[254:263, ] |>
   ggplot(aes(y = Year, x=Income)) + 
@@ -293,7 +293,7 @@ Visualize two quantitative variables of information inside a heatmap cell using 
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5}
+```{r, warning=FALSE, message=FALSE, fig.height=5, fig.width=5, eval=FALSE}
 library(ggDoubleHeat)
 worldbankdata[254:263, ] |>
   ggplot(aes(y = Year, x=Income)) + 

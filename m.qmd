@@ -227,7 +227,7 @@ Create mosaic plot
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE}
+```{r, warning=FALSE, message=FALSE, eval=FALSE}
 library(ggmosaic)
 worldbankdata |>
   filter(Year == 2022) |>
@@ -258,7 +258,7 @@ Create a mosaic plot with text or labels.
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE}
+```{r, warning=FALSE, message=FALSE, eval=FALSE}
 library(ggmosaic)
 worldbankdata |>
   filter(Year == 2022) |>

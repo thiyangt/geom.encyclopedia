@@ -1,6 +1,6 @@
 # A {#sec-a}
 
-```{r, message=FALSE, warning=FALSE,echo=FALSE}
+```{r, message=FALSE, warning=FALSE, echo=FALSE}
 library(tidyverse)
 library(drone)
 library(patchwork)
@@ -488,7 +488,7 @@ Plot Average Shifted Histogram (ASH). The ASH is a nonparametric probability den
 
 **Example**
 
-```{r, warning=FALSE, message=FALSE}
+```{r}
 #| warning: false
 #| message: false
 #| fig.width: 10
@@ -725,20 +725,13 @@ g <- g |>
   activate(nodes) |>
   mutate(degree = centrality_degree())
 
-a1 <- ggraph(g, layout = "hive", axis = region, sort.by = degree) +
+ggraph(g, layout = "hive", axis = region, sort.by = degree) +
   geom_edge_hive() +
   geom_axis_hive(aes(colour = region), size = 3) +
   geom_node_point(size = 5) +
   geom_node_text(aes(label = country), repel = TRUE) +
   coord_fixed()
 
-a2 <- ggraph(g, layout = "hive", axis = region, sort.by = degree, angle = pi/2) +
-  geom_edge_hive() +
-  geom_axis_hive(aes(colour = region), size = 3) +
-  geom_node_point(size = 5) +
-  geom_node_text(aes(label = country), repel = TRUE) +
-  coord_fixed()
-a1|a2
 ```
 
 ## geom_arrow_segement
